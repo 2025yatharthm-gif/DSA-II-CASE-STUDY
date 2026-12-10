@@ -1,0 +1,12 @@
+PASS: Basic insertion
+PASS: Multiple records and LRU eviction
+PASS: Repeated access and existing-key update
+PASS: Capacity zero
+PASS: Capacity one
+PASS: Empty cache and repeated operations
+PASS: Existing-key update when cache is full
+PASS: Oldest, newest, and oldest-access eviction
+PASS: 100,000 mixed stress operations
+PASS: Fixed-seed randomized oracle validation
+PASS: Negative capacity throws IllegalArgumentException
+Test summary: 11 PASS, 0 FAIL
